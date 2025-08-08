@@ -1,0 +1,18 @@
+
+(test
+ (name test_euclidean2)
+ (modules test_euclidean2 testable)
+ (libraries ocad alcotest))
+
+(test
+ (name test_euclidean3)
+ (modules test_euclidean3 testable)
+ (libraries ocad alcotest))
+
+(test
+ (name test_point)
+ (modules test_point)
+ (libraries ocad alcotest))
+
+(test
+ (name test_ocad))

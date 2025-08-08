@@ -1,0 +1,4 @@
+(executable
+ (public_name ocad)
+ (name main)
+ (libraries ocad))

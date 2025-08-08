@@ -1,0 +1,5 @@
+(library
+ (name ocad)
+ (public_name ocad)
+ (libraries zarith)
+ (preprocess (pps ppx_deriving.show)))
